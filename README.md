@@ -1,50 +1,48 @@
 # Pixela Habit Tracker
 
 ## Description
-A Python script that integrates with the Pixela API to track daily habits. Similar to a GitHub commit graph, this application posts your daily progress (e.g., hours spent coding) and visualizes it online.
+Habit tracking script integrated with Pixela REST API.
 
 ## Features
-- API integration using advanced HTTP methods (POST, PUT, DELETE).
-- Secure authentication via request headers.
-- Dynamically generates the current date for real-time habit tracking.
-- Modular code easily adaptable for different habits.
+- Pixela REST API integration
+- Dynamic date formatting
 
 ## Technologies
 - Python 3.x
-- 
-equests for RESTful API communication.
-- datetime for time management.
-
+- requests
 
 ## Installation
 1. Clone the repository:
-   ````bash
+   ```bash
    git clone https://github.com/MoayadAlshehry/habit-tracker.git
    cd habit-tracker
-   `
+   ```
 2. Install dependencies:
-   ````bash
+   ```bash
    pip install -r requirements.txt
-   `
-3. Open main.py and replace the placeholder variables (YOUR_PIXELA_TOKEN_HERE, YOUR_PIXELA_USERNAME_HERE, YOUR_GRAPH_ID_HERE) with your actual Pixela credentials.
+   ```
+3. Open configuration in main file and update credentials:
+   ```python
+   main.py
+TOKEN = "YOUR_PIXELA_TOKEN_HERE"
+   ```
 
 ## Usage
-Run the script daily to update your habit graph:
-````bash
+Run the application:
+```bash
 python main.py
-`
+```
 
 ## Project Structure
-- main.py: The core API interaction script.
-
+- `main.py`: Source module/asset.
+- `requirements.txt`: Source module/asset.
+- `LICENSE`: MIT License.
 
 ## Requirements
 - Python 3.9+
 
 ## Future Improvements
-- Create a CLI interface to accept habit intensity values dynamically.
-- Add a GUI for easier daily interactions.
-- Implement a cron job or scheduled task for automatic reminders.
+- Maintenance and enhancement updates.
 
 ## License
 This project is licensed under the MIT License.
