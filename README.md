@@ -18,19 +18,19 @@ equests for RESTful API communication.
 
 ## Installation
 1. Clone the repository:
-   `ash
+   ````bash
    git clone https://github.com/MoayadAlshehry/habit-tracker.git
    cd habit-tracker
    `
 2. Install dependencies:
-   `ash
+   ````bash
    pip install -r requirements.txt
    `
 3. Open main.py and replace the placeholder variables (YOUR_PIXELA_TOKEN_HERE, YOUR_PIXELA_USERNAME_HERE, YOUR_GRAPH_ID_HERE) with your actual Pixela credentials.
 
 ## Usage
 Run the script daily to update your habit graph:
-`ash
+````bash
 python main.py
 `
 
