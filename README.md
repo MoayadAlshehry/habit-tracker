@@ -19,7 +19,7 @@ equests for RESTful API communication.
 ## Installation
 1. Clone the repository:
    `ash
-   git clone https://github.com/yourusername/habit-tracker.git
+   git clone https://github.com/MoayadAlshehry/habit-tracker.git
    cd habit-tracker
    `
 2. Install dependencies:
@@ -36,7 +36,7 @@ python main.py
 
 ## Project Structure
 - main.py: The core API interaction script.
-- .env: Environment variables configuration.
+
 
 ## Requirements
 - Python 3.9+
