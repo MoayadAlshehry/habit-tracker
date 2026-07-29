@@ -13,19 +13,19 @@ Habit tracking script integrated with Pixela REST API.
 
 ## Installation
 1. Clone the repository:
-   ```bash
+```bash
    git clone https://github.com/MoayadAlshehry/habit-tracker.git
    cd habit-tracker
-   ```
+```
 2. Install dependencies:
-   ```bash
+```bash
    pip install -r requirements.txt
-   ```
+```
 3. Open configuration in main file and update credentials:
-   ```python
+```python
    main.py
 TOKEN = "YOUR_PIXELA_TOKEN_HERE"
-   ```
+```
 
 ## Usage
 Run the application:
